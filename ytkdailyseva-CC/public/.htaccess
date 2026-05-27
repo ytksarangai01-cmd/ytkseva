@@ -1,0 +1,4 @@
+# SPA fallback: serve index.html for client-side routes (HashRouter uses # so this is minimal)
+DirectoryIndex index.html
+
+# Gzip is configured in Apache httpd.conf (mod_deflate) — not here, to avoid 500 if module is off
