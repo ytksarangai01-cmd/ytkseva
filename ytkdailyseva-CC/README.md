@@ -2,6 +2,8 @@
 
 React (Vite) frontend + PHP API + MariaDB on a single **server PC** (XAMPP). Other PCs on the LAN use a browser only — no install.
 
+Node migration scaffold is now available in `server/` for offline LAN parity transition (same URL base path).
+
 ## Stack
 
 | Layer | Technology |
@@ -25,6 +27,7 @@ npm install          # first time
 npm run dev          # dev UI (port 8080, proxies API to XAMPP)
 npm run build        # production build
 npm run deploy       # build + copy to C:\xampp\htdocs\ytkdailyseva
+npm run start:node   # start Node backend (phase migration)
 ```
 
 ## Project layout

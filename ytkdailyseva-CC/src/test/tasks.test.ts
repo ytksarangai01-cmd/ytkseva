@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { parseTasks, formatTasks, TaskItem } from "../pages/Entries";
+import { parseTasks, formatTasks, TaskItem } from "../lib/types";
 
 describe("task serialization and parsing", () => {
   it("should parse tasks without metadata correctly", () => {
